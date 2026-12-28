@@ -1,0 +1,286 @@
+account_id,account_name,segment,tier,industry,region,csm_owner,cohort_month,arr,tenure_months,seats_purchased,seats_active,seat_utilization_pct,health_score,usage_trend_pct,feature_adoption_score,nps_score,support_tickets_90d,monthly_logins,days_to_renewal,exec_sponsor_active,days_since_last_qbr,churned
+ACC-1001,Frontier Systems,SMB,Starter,Cybersecurity,APAC,Sofia Martinez,2026-01,21300.0,27,36,31,87.1,85.8,4.0,86.6,81,1,472,311,1,64,0
+ACC-1002,Summit Software,Mid-Market,Silver,E-Commerce,EMEA,Aisha Patel,2025-07,63600.0,39,90,62,69.3,66.7,-4.8,59.7,-7,4,607,72,1,103,0
+ACC-1003,Caliber Digital,SMB,Starter,FinTech,EMEA,Elena Rostova,2026-07,17500.0,22,36,28,77.7,53.4,3.9,51.3,20,3,409,196,1,48,0
+ACC-1004,Core Finance,SMB,Silver,Insurance,North America,Priya Nair,2026-04,20800.0,11,32,22,70.1,46.0,0.3,66.7,25,4,192,195,1,43,0
+ACC-1005,Vista Analytics,Enterprise,Platinum,MarTech,North America,Elena Rostova,2024-04,83000.0,14,570,190,33.3,29.4,-20.3,50.3,14,10,2079,91,1,208,1
+ACC-1006,Metric Digital,SMB,Starter,DevTools,North America,Noah Kim,2025-10,22000.0,4,11,10,87.2,78.4,18.0,83.4,70,0,195,177,1,74,0
+ACC-1007,Nimbus Analytics,SMB,Silver,Manufacturing,APAC,Liam O'Connor,2026-01,10900.0,15,39,25,63.3,71.4,-5.0,43.1,33,0,162,65,1,40,0
+ACC-1008,Nimbus Technologies,SMB,Silver,HR Tech,North America,Liam O'Connor,2025-07,24600.0,35,30,23,78.3,83.3,26.2,80.1,63,1,158,75,1,18,0
+ACC-1009,Strata Cloud,Enterprise,Platinum,Clean Energy,North America,Priya Nair,2025-04,86900.0,22,389,184,47.3,33.8,-14.7,36.0,-22,8,1626,77,1,169,1
+ACC-1010,Summit Networks,Mid-Market,Silver,Supply Chain,North America,Sofia Martinez,2025-10,49200.0,28,115,52,45.3,66.8,-8.3,74.1,-4,2,722,139,1,82,0
+ACC-1011,Orbit Software,Mid-Market,Silver,FinTech,North America,Liam O'Connor,2025-01,60500.0,38,41,35,84.5,94.0,14.8,87.9,71,3,369,175,0,39,0
+ACC-1012,Signal Platforms,SMB,Starter,Clean Energy,APAC,Sofia Martinez,2024-07,10400.0,35,27,17,64.0,90.3,7.5,83.8,37,5,147,285,0,32,0
+ACC-1013,Relay Analytics,SMB,Starter,Cybersecurity,APAC,Marcus Chen,2025-07,10800.0,11,18,16,87.1,80.9,27.1,79.4,64,1,204,151,0,17,0
+ACC-1014,Pivot Networks,SMB,Starter,EdTech,North America,Noah Kim,2025-01,23500.0,30,31,23,73.1,62.6,-0.5,54.1,5,10,177,225,1,88,1
+ACC-1015,Polaris Systems,Mid-Market,Gold,EdTech,North America,Priya Nair,2024-10,52800.0,20,146,140,95.7,77.7,15.7,73.6,38,7,2696,212,1,56,0
+ACC-1016,Octane Works,Enterprise,Platinum,Insurance,APAC,Liam O'Connor,2024-01,172500.0,13,139,124,89.1,89.7,16.2,77.9,33,1,1446,126,1,43,0
+ACC-1017,Solstice Group,Mid-Market,Silver,HR Tech,North America,Daniel Brooks,2026-04,35700.0,20,133,50,37.3,43.7,-25.1,35.1,13,12,439,104,0,129,1
+ACC-1018,Traction Cloud,Enterprise,Gold,HealthTech,North America,Priya Nair,2026-07,157000.0,34,435,431,99.0,87.7,0.6,87.9,73,1,5099,220,1,14,0
+ACC-1019,Pivot Systems,SMB,Silver,Manufacturing,North America,Marcus Chen,2025-07,23300.0,16,27,19,71.5,85.2,24.9,69.4,56,2,315,164,1,67,0
+ACC-1020,Insight Platforms,SMB,Silver,Cybersecurity,North America,Elena Rostova,2024-01,24200.0,36,26,24,91.5,86.9,17.5,95.0,59,6,296,111,1,44,0
+ACC-1021,Zenith Logistics,SMB,Silver,HealthTech,EMEA,Sofia Martinez,2024-04,13800.0,12,23,19,84.5,91.8,11.8,75.7,45,0,121,329,1,53,0
+ACC-1022,Meridian Health,Mid-Market,Gold,HealthTech,EMEA,Elena Rostova,2024-01,27900.0,16,50,22,43.2,54.8,-2.7,67.5,44,5,356,143,0,81,1
+ACC-1023,Catalyst Finance,SMB,Silver,DevTools,North America,Priya Nair,2025-01,17600.0,15,16,13,84.0,47.3,-1.3,71.6,40,8,126,198,1,116,1
+ACC-1024,Relay Group,SMB,Silver,Supply Chain,EMEA,Sofia Martinez,2024-04,6800.0,26,44,35,79.5,79.6,8.2,50.0,28,3,489,212,0,85,0
+ACC-1025,Skyline Labs,SMB,Silver,Supply Chain,North America,Sofia Martinez,2025-07,20500.0,33,44,29,64.8,68.6,0.9,75.9,-8,6,321,202,1,102,0
+ACC-1026,Strata Platforms,Enterprise,Platinum,HR Tech,APAC,Elena Rostova,2026-01,116100.0,20,394,320,81.2,85.7,16.5,68.1,43,3,5323,162,1,37,0
+ACC-1027,Traction Works,Mid-Market,Silver,Supply Chain,North America,Daniel Brooks,2025-04,42800.0,3,104,103,99.0,94.0,30.5,99.0,56,3,2075,247,1,27,0
+ACC-1028,Helios AI,Enterprise,Platinum,Manufacturing,North America,Elena Rostova,2026-07,100900.0,8,143,121,84.5,88.7,5.2,79.7,38,2,1592,352,1,18,0
+ACC-1029,Helios Works,Enterprise,Platinum,HealthTech,EMEA,Aisha Patel,2024-07,175400.0,34,446,124,27.8,43.5,-9.5,34.8,-42,5,1357,127,0,116,1
+ACC-1030,Solstice Digital,SMB,Starter,HealthTech,APAC,Aisha Patel,2025-04,22200.0,29,14,14,97.7,86.7,14.9,72.8,59,1,169,129,1,67,0
+ACC-1031,Pinnacle Commerce,SMB,Silver,Clean Energy,North America,Marcus Chen,2026-07,8800.0,10,43,37,86.0,70.8,11.1,81.1,48,3,444,177,1,42,0
+ACC-1032,Lattice Analytics,SMB,Silver,FinTech,EMEA,Aisha Patel,2025-01,15200.0,39,13,6,46.8,50.8,-14.1,44.6,8,11,95,114,1,208,1
+ACC-1033,Redwood Works,Mid-Market,Silver,Cybersecurity,EMEA,Liam O'Connor,2025-01,51900.0,24,80,68,84.7,84.9,5.0,83.3,60,2,1298,179,1,37,0
+ACC-1034,Radiant HQ,Mid-Market,Silver,Cybersecurity,EMEA,Daniel Brooks,2025-10,56300.0,19,81,73,90.1,85.6,20.6,94.8,67,5,1028,111,1,26,0
+ACC-1035,Signal Health,Mid-Market,Gold,Cybersecurity,EMEA,Priya Nair,2024-04,61300.0,35,63,52,82.0,84.0,17.1,94.5,72,1,804,326,1,27,0
+ACC-1036,Solstice Technologies,Enterprise,Gold,Manufacturing,EMEA,Sofia Martinez,2026-07,179100.0,44,443,378,85.3,69.2,10.7,86.9,27,3,4321,192,1,52,0
+ACC-1037,Tempo Solutions,Enterprise,Gold,MarTech,North America,Marcus Chen,2024-10,100700.0,22,430,381,88.5,80.2,18.9,84.2,46,4,4435,269,1,21,0
+ACC-1038,Nimbus Works,Mid-Market,Gold,HR Tech,APAC,Elena Rostova,2024-10,28900.0,43,50,20,40.0,40.1,-21.0,33.0,-42,7,268,60,1,158,1
+ACC-1039,Crest Health,Enterprise,Platinum,DevTools,APAC,Aisha Patel,2025-10,126600.0,10,345,275,79.8,84.1,21.2,90.8,64,2,1886,265,1,55,0
+ACC-1040,Lumen Solutions,SMB,Starter,FinTech,APAC,Aisha Patel,2026-04,20800.0,7,9,6,67.0,61.6,-10.6,63.0,19,4,81,147,1,40,1
+ACC-1041,Nimbus Dynamics,Mid-Market,Silver,DevTools,North America,Noah Kim,2024-07,30900.0,35,44,38,85.3,82.8,25.6,78.7,62,3,325,183,1,20,0
+ACC-1042,Delta Health,SMB,Starter,EdTech,North America,Priya Nair,2024-01,21800.0,18,34,25,73.7,84.0,27.3,75.1,25,2,162,135,1,56,0
+ACC-1043,Clear Dynamics,SMB,Starter,HR Tech,North America,Elena Rostova,2025-04,18500.0,36,14,10,74.4,85.0,17.3,72.0,68,2,186,168,1,5,0
+ACC-1044,Nimbus Cloud,Mid-Market,Silver,FinTech,EMEA,Elena Rostova,2026-07,51000.0,21,58,35,61.1,77.4,-9.9,84.0,0,4,627,86,0,40,0
+ACC-1045,Elevate Platforms,SMB,Silver,Insurance,EMEA,Aisha Patel,2025-01,13900.0,37,29,17,57.0,75.6,1.1,40.2,38,7,129,152,1,84,1
+ACC-1046,Ripple Health,SMB,Starter,Clean Energy,North America,Daniel Brooks,2024-04,12400.0,44,20,17,83.6,84.5,10.3,85.4,33,2,194,175,1,37,0
+ACC-1047,Strata Works,Mid-Market,Silver,Supply Chain,APAC,Liam O'Connor,2025-10,49700.0,45,35,31,89.7,78.1,20.0,80.0,72,0,201,256,1,71,0
+ACC-1048,Elevate Logistics,Mid-Market,Silver,MarTech,North America,Priya Nair,2024-07,65600.0,6,145,144,99.0,85.8,2.1,66.0,61,2,2626,190,1,59,0
+ACC-1049,Octane Logistics,SMB,Starter,MarTech,EMEA,Marcus Chen,2025-07,12100.0,34,40,26,64.0,66.6,5.0,77.6,81,1,153,324,1,60,0
+ACC-1050,Synergy Networks,Enterprise,Platinum,Supply Chain,North America,Daniel Brooks,2025-10,170700.0,20,636,534,84.0,90.8,16.6,90.0,36,1,4012,115,1,11,0
+ACC-1051,Elevate Commerce,Enterprise,Platinum,DevTools,North America,Daniel Brooks,2025-07,75600.0,3,562,309,54.9,65.0,-15.7,24.5,-34,16,2326,48,0,201,1
+ACC-1052,Datapulse HQ,Enterprise,Platinum,Cybersecurity,North America,Priya Nair,2025-04,182200.0,12,635,607,95.6,81.3,17.4,87.4,43,6,9571,336,1,60,0
+ACC-1053,Polaris Works,SMB,Silver,Supply Chain,EMEA,Noah Kim,2024-04,10900.0,27,9,8,88.7,79.3,27.3,87.6,53,2,64,175,1,41,0
+ACC-1054,Synergy Technologies,SMB,Starter,HealthTech,North America,Daniel Brooks,2025-01,20800.0,8,27,16,60.8,65.0,-34.7,51.7,9,5,125,60,0,134,1
+ACC-1055,Velocity Cloud,SMB,Starter,EdTech,North America,Noah Kim,2024-10,14300.0,44,10,5,46.1,30.8,-27.7,25.0,-53,11,53,44,0,209,1
+ACC-1056,Frontier Logistics,SMB,Starter,MarTech,EMEA,Marcus Chen,2025-04,13400.0,28,23,22,96.7,87.6,13.1,90.7,55,3,391,190,1,51,0
+ACC-1057,Lattice Cloud,Mid-Market,Gold,Supply Chain,EMEA,Marcus Chen,2024-07,33200.0,35,76,65,85.0,46.0,-3.4,66.3,21,4,675,73,1,123,0
+ACC-1058,Crest Labs,Mid-Market,Silver,DevTools,North America,Priya Nair,2024-10,35900.0,42,121,91,75.5,86.3,3.6,81.3,73,2,968,114,1,17,0
+ACC-1059,Pinnacle Works,Enterprise,Platinum,E-Commerce,APAC,Aisha Patel,2026-04,119700.0,22,421,112,26.5,55.4,-22.2,16.0,-60,10,1330,98,0,77,1
+ACC-1060,Ripple Platforms,Enterprise,Gold,DevTools,North America,Marcus Chen,2025-04,92800.0,35,150,91,60.7,50.2,-16.6,46.6,-20,17,1468,134,0,150,1
+ACC-1061,Wave Digital,SMB,Starter,Supply Chain,North America,Noah Kim,2024-10,20800.0,27,21,6,30.8,42.5,-27.2,40.3,-43,8,84,133,1,133,1
+ACC-1062,Velocity Commerce,Mid-Market,Gold,FinTech,EMEA,Marcus Chen,2025-04,52300.0,34,114,17,15.0,33.3,-20.2,23.4,-53,7,252,80,1,130,1
+ACC-1063,Wave Labs,Mid-Market,Silver,Insurance,APAC,Liam O'Connor,2025-01,42500.0,42,60,53,89.1,74.0,11.2,83.6,83,4,904,95,1,22,0
+ACC-1064,Lumen Corp,SMB,Silver,FinTech,EMEA,Aisha Patel,2026-04,23900.0,7,34,19,57.0,18.0,-3.1,39.8,-9,8,156,77,1,177,1
+ACC-1065,Metric Analytics,SMB,Silver,EdTech,LATAM,Daniel Brooks,2026-07,24300.0,3,34,28,83.6,84.4,12.9,70.5,80,4,531,135,1,41,0
+ACC-1066,Quantum Health,Mid-Market,Gold,EdTech,North America,Daniel Brooks,2024-10,53000.0,43,130,29,22.2,44.1,-26.0,20.6,-19,15,150,41,0,178,1
+ACC-1067,Tempo Platforms,Mid-Market,Gold,HealthTech,North America,Daniel Brooks,2025-10,27100.0,17,145,105,72.4,83.0,21.9,99.0,53,4,1677,182,1,59,0
+ACC-1068,Helios Technologies,Mid-Market,Silver,DevTools,APAC,Sofia Martinez,2024-04,30900.0,19,43,18,41.5,34.6,-41.8,23.9,-3,16,270,113,0,97,1
+ACC-1069,Meridian Platforms,Enterprise,Gold,HR Tech,APAC,Liam O'Connor,2026-01,155100.0,30,573,431,75.1,62.1,-12.8,68.1,14,4,2774,203,0,59,0
+ACC-1070,Zenith Finance,Mid-Market,Gold,Insurance,APAC,Marcus Chen,2024-10,44300.0,5,82,63,76.8,88.4,29.4,78.0,98,1,473,245,0,52,0
+ACC-1071,Altiq Works,Enterprise,Platinum,HealthTech,North America,Elena Rostova,2025-04,130700.0,26,368,273,74.2,95.9,24.1,63.5,66,3,5660,182,1,41,0
+ACC-1072,Kinetix Works,Mid-Market,Silver,EdTech,LATAM,Sofia Martinez,2024-10,60800.0,18,149,90,60.4,61.1,-4.5,63.0,21,6,738,87,1,125,1
+ACC-1073,Clear Commerce,SMB,Starter,MarTech,North America,Aisha Patel,2025-01,14100.0,32,35,25,72.4,46.0,3.8,63.9,45,9,218,48,1,91,1
+ACC-1074,Clear Works,Enterprise,Platinum,HR Tech,APAC,Aisha Patel,2025-04,175800.0,7,202,175,86.9,81.3,20.0,77.5,51,1,2522,63,0,8,0
+ACC-1075,Pinnacle Cloud,Enterprise,Platinum,Supply Chain,North America,Elena Rostova,2024-01,128600.0,36,310,111,35.7,36.9,-16.6,18.1,1,13,788,129,0,203,1
+ACC-1076,FlowGrid Networks,Mid-Market,Silver,MarTech,North America,Noah Kim,2026-07,59800.0,27,141,82,58.2,49.9,2.1,67.5,42,3,609,162,0,80,0
+ACC-1077,Skyline HQ,Mid-Market,Silver,MarTech,LATAM,Priya Nair,2026-04,56300.0,33,43,6,15.0,32.4,-13.9,52.3,-5,12,72,70,0,131,1
+ACC-1078,Aether Software,SMB,Starter,DevTools,North America,Liam O'Connor,2026-07,23600.0,8,17,16,95.3,72.0,10.4,77.6,48,2,237,119,1,64,0
+ACC-1079,Meridian Logistics,Mid-Market,Gold,HR Tech,EMEA,Elena Rostova,2025-04,37800.0,22,51,35,68.2,66.2,-15.3,55.7,12,7,392,92,0,50,1
+ACC-1080,Horizon AI,SMB,Starter,E-Commerce,North America,Aisha Patel,2026-07,14300.0,34,11,10,86.4,85.5,28.2,84.6,69,3,171,103,1,6,0
+ACC-1081,Octane Networks,SMB,Starter,E-Commerce,LATAM,Elena Rostova,2026-07,22100.0,25,19,9,48.6,65.0,-23.5,38.9,-32,6,104,21,0,208,1
+ACC-1082,Summit Commerce,Mid-Market,Gold,Supply Chain,North America,Daniel Brooks,2024-07,42000.0,17,96,76,78.7,88.1,18.3,87.5,62,2,1533,108,1,36,0
+ACC-1083,Octane AI,SMB,Starter,Manufacturing,EMEA,Noah Kim,2026-01,15700.0,26,12,9,78.9,90.5,19.9,74.0,92,3,87,72,0,68,0
+ACC-1084,Meridian Group,Enterprise,Gold,Manufacturing,North America,Daniel Brooks,2024-10,73000.0,43,177,69,39.0,59.9,-16.3,46.4,-9,7,576,53,0,76,1
+ACC-1085,Insight Solutions,Enterprise,Platinum,HR Tech,LATAM,Elena Rostova,2026-01,181700.0,10,350,326,93.2,86.7,3.6,84.6,64,3,5565,69,1,59,0
+ACC-1086,Altiq Labs,Enterprise,Gold,DevTools,North America,Sofia Martinez,2026-04,122000.0,5,586,469,80.0,70.9,-4.1,65.0,14,4,4348,181,1,79,0
+ACC-1087,Lattice Commerce,SMB,Silver,Cybersecurity,EMEA,Elena Rostova,2024-04,17300.0,16,17,16,93.5,99.0,9.3,89.8,68,5,328,337,1,41,0
+ACC-1088,Apex Labs,Mid-Market,Silver,Insurance,North America,Noah Kim,2025-04,32400.0,33,46,35,76.4,83.6,20.6,88.4,48,2,701,96,1,46,0
+ACC-1089,Pulse Corp,Enterprise,Platinum,HR Tech,North America,Marcus Chen,2026-07,111100.0,28,467,183,39.1,34.2,-27.5,47.2,-41,8,1026,86,0,84,1
+ACC-1090,Traction Commerce,Mid-Market,Gold,HealthTech,APAC,Noah Kim,2025-07,47900.0,45,123,106,86.4,77.5,5.0,81.3,62,1,1172,152,1,48,0
+ACC-1091,Skyline Health,Enterprise,Platinum,DevTools,APAC,Elena Rostova,2025-01,150300.0,23,342,196,57.3,72.8,7.7,68.8,56,10,1622,52,1,90,1
+ACC-1092,Catalyst Cloud,SMB,Starter,HealthTech,EMEA,Priya Nair,2025-04,20000.0,45,43,40,92.5,92.6,6.7,77.0,39,1,696,81,0,55,0
+ACC-1093,Harbor Finance,Mid-Market,Silver,Supply Chain,North America,Noah Kim,2025-04,63700.0,39,38,15,40.5,18.0,-26.8,37.4,-14,9,71,44,0,98,1
+ACC-1094,Metric Logistics,Mid-Market,Gold,Manufacturing,APAC,Elena Rostova,2026-04,55700.0,3,42,30,70.6,64.1,6.3,75.0,28,5,491,190,0,41,1
+ACC-1095,Northstar Commerce,Mid-Market,Gold,HR Tech,North America,Priya Nair,2025-01,54100.0,35,65,62,95.3,80.5,31.4,83.4,62,2,730,147,1,38,0
+ACC-1096,Traction Software,SMB,Silver,Manufacturing,North America,Priya Nair,2024-04,24800.0,14,9,8,93.0,68.5,27.2,79.1,64,2,122,231,1,5,0
+ACC-1097,Elevate HQ,Mid-Market,Silver,Supply Chain,North America,Elena Rostova,2025-04,64200.0,26,113,102,90.2,79.2,27.5,85.6,73,4,1965,218,1,43,0
+ACC-1098,Core Labs,Enterprise,Platinum,E-Commerce,EMEA,Noah Kim,2025-07,164200.0,5,558,355,63.7,28.9,-21.4,31.6,-20,15,4166,23,0,84,1
+ACC-1099,Ripple Works,Enterprise,Gold,HealthTech,EMEA,Priya Nair,2026-01,151500.0,29,501,158,31.5,48.8,-35.6,32.3,-11,11,1967,70,0,129,1
+ACC-1100,Pivot AI,SMB,Starter,Clean Energy,EMEA,Noah Kim,2024-07,16100.0,14,21,20,93.9,95.0,-1.3,64.4,38,2,144,278,1,36,0
+ACC-1101,Vertex Analytics,SMB,Silver,DevTools,EMEA,Aisha Patel,2025-07,7400.0,44,42,32,77.3,76.9,14.9,75.1,58,0,570,337,1,47,0
+ACC-1102,Radiant AI,SMB,Silver,Manufacturing,North America,Sofia Martinez,2026-04,8700.0,13,11,6,50.0,50.0,-24.4,52.0,-26,17,46,107,0,161,1
+ACC-1103,Lumen Finance,Mid-Market,Gold,Insurance,EMEA,Marcus Chen,2025-04,41500.0,17,36,32,87.6,84.1,9.9,76.0,55,6,424,70,1,72,0
+ACC-1104,Altiq HQ,SMB,Starter,Cybersecurity,North America,Daniel Brooks,2026-01,7100.0,38,30,30,99.0,89.4,7.1,85.0,79,3,480,357,1,6,0
+ACC-1105,Nimbus AI,SMB,Silver,EdTech,North America,Daniel Brooks,2024-04,23600.0,19,8,5,61.7,42.4,-24.9,61.4,-17,11,70,42,0,169,1
+ACC-1106,Catalyst Health,SMB,Silver,MarTech,APAC,Daniel Brooks,2025-01,17900.0,37,16,9,57.3,65.3,-3.3,58.1,42,6,126,192,0,110,0
+ACC-1107,Core Logistics,Mid-Market,Gold,DevTools,North America,Sofia Martinez,2025-04,37800.0,31,62,53,85.4,94.0,27.4,86.5,67,3,405,104,1,34,0
+ACC-1108,Radiant Technologies,Mid-Market,Silver,FinTech,LATAM,Daniel Brooks,2025-04,53200.0,10,132,63,47.4,30.1,-9.3,56.9,-19,15,922,113,1,194,1
+ACC-1109,Meridian Finance,Enterprise,Platinum,Cybersecurity,EMEA,Sofia Martinez,2025-04,141000.0,19,367,318,86.6,80.2,26.7,81.4,60,1,4591,228,0,61,0
+ACC-1110,Summit Dynamics,SMB,Starter,Clean Energy,APAC,Daniel Brooks,2024-07,22700.0,13,44,30,68.1,57.8,-7.1,53.1,51,5,478,141,1,86,1
+ACC-1111,Ripple Commerce,Mid-Market,Silver,Supply Chain,EMEA,Elena Rostova,2024-10,36200.0,38,51,43,83.7,77.2,5.4,99.0,85,1,754,227,1,49,0
+ACC-1112,Verge Dynamics,Enterprise,Platinum,Cybersecurity,EMEA,Liam O'Connor,2025-04,138500.0,4,297,242,81.6,79.1,10.9,82.8,39,1,2346,215,1,67,0
+ACC-1113,Harbor Dynamics,Mid-Market,Gold,MarTech,EMEA,Liam O'Connor,2026-01,60300.0,7,44,32,73.1,82.4,23.0,93.3,50,1,585,357,1,7,0
+ACC-1114,Spark Corp,Mid-Market,Silver,HR Tech,North America,Elena Rostova,2025-07,56900.0,28,75,65,86.7,76.2,21.5,82.6,80,3,949,149,0,60,0
+ACC-1115,Evergreen Software,Enterprise,Gold,FinTech,North America,Daniel Brooks,2025-10,141600.0,25,452,351,77.8,85.3,8.7,72.6,56,2,3910,197,1,56,0
+ACC-1116,Quantum Analytics,SMB,Starter,Insurance,EMEA,Priya Nair,2025-07,7000.0,23,28,23,81.2,91.1,24.4,74.6,78,0,240,120,0,66,0
+ACC-1117,Vector HQ,SMB,Silver,E-Commerce,North America,Aisha Patel,2024-10,19200.0,18,31,11,34.0,35.1,-10.1,49.2,-29,13,126,117,1,135,1
+ACC-1118,Strata Technologies,SMB,Starter,DevTools,North America,Sofia Martinez,2026-01,23900.0,22,32,27,85.8,87.5,23.6,94.8,68,2,334,153,1,62,0
+ACC-1119,Terra Analytics,Mid-Market,Gold,Cybersecurity,North America,Sofia Martinez,2024-01,37300.0,9,81,80,98.8,77.1,6.3,78.4,63,1,1045,189,1,22,0
+ACC-1120,Horizon Technologies,SMB,Starter,DevTools,LATAM,Liam O'Connor,2024-07,14300.0,8,22,18,84.1,88.7,4.7,90.8,62,4,352,177,1,73,0
+ACC-1121,Meridian Corp,Mid-Market,Gold,E-Commerce,EMEA,Sofia Martinez,2024-07,55100.0,36,149,136,91.3,76.7,8.9,93.9,52,1,818,306,0,22,0
+ACC-1122,Northstar Software,SMB,Starter,FinTech,APAC,Noah Kim,2025-04,21600.0,45,14,9,66.6,52.7,1.8,40.6,51,4,76,181,0,36,0
+ACC-1123,Catalyst Works,Enterprise,Platinum,Manufacturing,EMEA,Priya Nair,2024-10,191200.0,42,173,153,88.4,81.2,11.0,77.9,48,0,2173,157,1,22,0
+ACC-1124,FlowGrid Logistics,Mid-Market,Gold,HealthTech,EMEA,Priya Nair,2025-07,28500.0,44,98,53,54.0,64.4,6.6,81.3,24,6,400,195,0,95,0
+ACC-1125,Bright Logistics,Enterprise,Gold,Insurance,North America,Noah Kim,2025-10,105200.0,16,591,452,76.6,57.3,4.5,75.7,45,5,6576,152,1,46,0
+ACC-1126,Momentum Technologies,Mid-Market,Gold,DevTools,North America,Sofia Martinez,2024-10,58400.0,19,42,37,89.2,66.4,-2.0,72.8,45,1,326,314,1,65,0
+ACC-1127,Polaris Networks,Mid-Market,Gold,Insurance,North America,Daniel Brooks,2024-10,46300.0,22,105,83,78.7,79.9,15.1,85.1,67,4,671,307,1,50,0
+ACC-1128,Helios Software,Enterprise,Gold,E-Commerce,North America,Marcus Chen,2025-07,178400.0,3,600,549,91.6,78.6,3.1,88.5,99,0,5798,219,1,72,0
+ACC-1129,Harbor Works,Enterprise,Gold,DevTools,North America,Liam O'Connor,2025-10,92800.0,5,628,481,76.6,72.9,-6.3,63.1,12,7,7616,103,1,74,0
+ACC-1130,Frontier Solutions,Mid-Market,Silver,Cybersecurity,EMEA,Marcus Chen,2024-07,39600.0,37,73,61,84.0,78.2,13.4,80.0,82,1,739,303,1,23,0
+ACC-1131,Cloud Health,Enterprise,Gold,FinTech,APAC,Liam O'Connor,2026-04,90000.0,23,647,295,45.6,33.6,-22.2,40.0,7,14,1554,18,0,179,1
+ACC-1132,Horizon Systems,SMB,Silver,FinTech,North America,Marcus Chen,2025-07,24300.0,43,13,7,54.9,52.7,5.9,70.4,15,1,95,210,1,126,0
+ACC-1133,Harbor HQ,Mid-Market,Silver,HealthTech,North America,Marcus Chen,2024-04,46200.0,38,54,33,60.8,82.0,2.4,70.6,5,2,226,38,0,85,0
+ACC-1134,Quantum Systems,Mid-Market,Gold,E-Commerce,North America,Elena Rostova,2026-07,63800.0,37,140,127,90.5,75.3,17.0,87.5,64,0,1847,229,1,15,0
+ACC-1135,Radiant Software,Mid-Market,Gold,Cybersecurity,EMEA,Liam O'Connor,2026-01,57200.0,15,114,97,85.0,68.8,12.0,66.7,20,1,724,47,1,68,0
+ACC-1136,FinStack Analytics,Enterprise,Platinum,EdTech,North America,Noah Kim,2025-07,184700.0,36,278,248,89.4,73.8,7.7,85.7,61,1,1823,275,1,27,0
+ACC-1137,Octane Finance,SMB,Starter,Cybersecurity,LATAM,Marcus Chen,2024-07,15300.0,39,20,15,73.0,88.4,17.4,75.2,46,2,142,61,0,10,0
+ACC-1138,Datapulse Networks,Mid-Market,Silver,EdTech,EMEA,Liam O'Connor,2024-04,52200.0,4,107,67,62.9,60.2,-6.3,73.2,44,3,710,37,0,62,0
+ACC-1139,FinStack Logistics,SMB,Starter,Insurance,North America,Sofia Martinez,2026-07,7000.0,23,30,14,46.3,41.9,-35.6,47.4,-58,17,79,65,0,109,1
+ACC-1140,Delta Group,Enterprise,Platinum,Supply Chain,APAC,Sofia Martinez,2024-10,187900.0,23,265,236,88.9,78.0,16.3,82.6,66,4,1490,87,1,64,0
+ACC-1141,Delta Solutions,Mid-Market,Gold,Clean Energy,EMEA,Daniel Brooks,2025-04,30800.0,41,39,15,38.9,45.3,-46.0,37.9,-18,14,130,120,0,179,1
+ACC-1142,Traction Solutions,Mid-Market,Silver,MarTech,LATAM,Daniel Brooks,2025-04,61100.0,3,53,43,81.8,91.1,1.8,87.4,79,2,588,171,0,35,0
+ACC-1143,Core Platforms,SMB,Silver,FinTech,EMEA,Liam O'Connor,2026-07,24500.0,30,9,3,37.2,46.3,-12.0,41.7,-40,17,40,27,1,111,1
+ACC-1144,Orbit Dynamics,Mid-Market,Gold,FinTech,APAC,Aisha Patel,2025-10,28200.0,23,69,57,82.9,88.1,14.6,83.4,51,2,545,296,1,51,0
+ACC-1145,Flux AI,Mid-Market,Gold,Manufacturing,APAC,Priya Nair,2024-10,39200.0,21,35,30,85.5,85.2,18.9,78.8,47,5,436,284,1,10,0
+ACC-1146,Aether AI,Mid-Market,Gold,Supply Chain,North America,Elena Rostova,2026-01,64400.0,11,138,83,60.2,61.7,-13.5,69.3,-2,0,474,36,1,38,0
+ACC-1147,Caliber Networks,Mid-Market,Silver,E-Commerce,EMEA,Liam O'Connor,2026-04,49100.0,15,85,65,76.6,76.5,-1.5,79.0,49,3,1000,301,1,62,0
+ACC-1148,Radiant Logistics,Mid-Market,Silver,HealthTech,LATAM,Noah Kim,2024-10,46400.0,21,128,86,67.3,63.6,-18.0,73.6,-12,7,1209,170,1,99,1
+ACC-1149,Velocity Works,Mid-Market,Silver,EdTech,EMEA,Marcus Chen,2024-07,28000.0,45,36,23,63.2,68.7,-6.9,58.8,25,5,270,244,1,50,0
+ACC-1150,FinStack Solutions,Enterprise,Platinum,Clean Energy,LATAM,Daniel Brooks,2025-07,177700.0,30,413,107,25.9,49.5,-18.0,56.3,-49,10,969,131,1,209,1
+ACC-1151,Metric Commerce,SMB,Starter,EdTech,EMEA,Daniel Brooks,2024-04,21700.0,21,17,13,75.7,64.2,-5.7,60.2,40,7,193,234,1,79,0
+ACC-1152,Velocity Dynamics,SMB,Starter,Clean Energy,LATAM,Marcus Chen,2024-10,22800.0,16,43,38,89.4,95.5,12.4,91.6,69,2,492,138,1,8,0
+ACC-1153,Octane Analytics,Enterprise,Platinum,Insurance,EMEA,Noah Kim,2026-04,147000.0,13,267,199,74.4,77.6,28.1,86.8,68,4,2395,165,1,16,0
+ACC-1154,Core Cloud,Mid-Market,Silver,DevTools,North America,Aisha Patel,2026-01,47900.0,30,66,52,79.1,91.3,7.2,69.4,71,0,353,230,1,62,0
+ACC-1155,Flux Technologies,Enterprise,Platinum,Supply Chain,North America,Marcus Chen,2025-10,95000.0,42,601,325,54.1,48.9,-30.9,39.1,-7,9,4979,72,0,96,1
+ACC-1156,Clear Finance,SMB,Starter,EdTech,North America,Sofia Martinez,2024-04,14400.0,34,26,21,80.6,76.8,15.8,99.0,49,3,176,323,1,8,0
+ACC-1157,FinStack Networks,Mid-Market,Gold,Manufacturing,APAC,Liam O'Connor,2025-01,54100.0,26,41,32,78.9,89.5,13.6,68.2,72,0,272,205,1,6,0
+ACC-1158,Vista HQ,SMB,Starter,Insurance,North America,Daniel Brooks,2024-10,17200.0,41,14,10,73.3,55.7,7.2,60.3,35,11,169,155,1,128,0
+ACC-1159,Aether Platforms,SMB,Silver,E-Commerce,LATAM,Marcus Chen,2024-10,20400.0,30,25,21,85.1,97.4,5.8,81.6,62,1,245,317,1,10,0
+ACC-1160,Meridian Labs,SMB,Silver,DevTools,LATAM,Noah Kim,2026-07,24300.0,31,11,9,79.9,88.3,7.8,88.7,63,7,163,209,1,54,0
+ACC-1161,Verge Solutions,Enterprise,Platinum,Clean Energy,North America,Sofia Martinez,2025-10,70600.0,5,203,130,64.2,57.0,1.9,54.4,19,6,1737,92,0,55,0
+ACC-1162,Evergreen Labs,SMB,Starter,MarTech,North America,Daniel Brooks,2025-04,12600.0,37,42,38,90.6,86.0,16.2,77.6,50,4,570,224,1,55,0
+ACC-1163,Skyline AI,Enterprise,Platinum,HealthTech,EMEA,Daniel Brooks,2025-07,103300.0,43,314,261,83.2,79.6,12.4,79.4,74,5,2960,214,1,21,0
+ACC-1164,Apex Logistics,Enterprise,Platinum,HealthTech,North America,Elena Rostova,2025-04,82200.0,38,183,142,77.7,87.8,23.8,68.2,47,2,2906,260,1,37,0
+ACC-1165,Orbit Corp,Mid-Market,Silver,MarTech,APAC,Liam O'Connor,2025-10,33900.0,21,51,28,55.4,50.7,-3.3,64.6,-5,7,407,200,0,66,1
+ACC-1166,Orbit Commerce,Mid-Market,Silver,Cybersecurity,EMEA,Sofia Martinez,2025-01,43700.0,24,60,25,42.2,37.7,-9.4,50.3,9,9,350,60,0,145,1
+ACC-1167,Clear Analytics,SMB,Starter,E-Commerce,North America,Noah Kim,2024-07,8200.0,18,10,5,46.8,39.1,-32.8,38.9,-19,10,33,66,0,121,1
+ACC-1168,Traction Platforms,SMB,Silver,Clean Energy,North America,Priya Nair,2024-04,8500.0,5,22,17,75.5,86.8,3.1,74.3,73,0,181,73,1,46,0
+ACC-1169,Ripple Cloud,Mid-Market,Silver,FinTech,North America,Priya Nair,2025-04,46200.0,44,109,88,81.1,86.2,2.3,77.0,66,1,654,247,1,19,0
+ACC-1170,Bright HQ,SMB,Silver,MarTech,EMEA,Marcus Chen,2026-04,9800.0,30,34,18,51.6,34.0,-15.8,68.0,-3,8,150,93,0,87,1
+ACC-1171,Meridian Cloud,Mid-Market,Gold,EdTech,APAC,Daniel Brooks,2026-07,38900.0,21,138,87,62.8,66.0,1.0,48.7,29,4,1367,104,0,107,0
+ACC-1172,Delta Software,Mid-Market,Silver,E-Commerce,LATAM,Priya Nair,2025-04,64900.0,10,111,87,78.4,61.3,-8.3,63.3,36,7,1063,181,1,59,0
+ACC-1173,Metric Dynamics,Mid-Market,Gold,HR Tech,EMEA,Liam O'Connor,2024-07,42100.0,20,109,25,22.7,29.5,-25.2,32.0,-40,14,218,102,0,168,1
+ACC-1174,Verge Logistics,SMB,Silver,Supply Chain,APAC,Liam O'Connor,2025-01,22000.0,21,14,12,87.3,87.1,24.8,91.1,47,3,112,261,1,17,0
+ACC-1175,Pulse AI,Enterprise,Platinum,DevTools,APAC,Noah Kim,2026-04,165500.0,16,261,236,90.5,92.2,17.3,80.4,66,3,3529,245,1,62,0
+ACC-1176,Meridian Software,Enterprise,Gold,Insurance,North America,Elena Rostova,2026-01,131900.0,6,573,192,33.6,35.9,-13.1,41.1,-4,12,2343,27,0,143,1
+ACC-1177,Bright Systems,Mid-Market,Silver,FinTech,North America,Marcus Chen,2026-04,34500.0,31,95,69,73.1,69.1,0.8,73.6,39,1,642,124,1,125,0
+ACC-1178,Lumen Commerce,SMB,Starter,E-Commerce,EMEA,Elena Rostova,2024-07,23500.0,44,37,30,81.2,75.5,6.6,76.5,25,6,218,291,1,13,0
+ACC-1179,Quantum Dynamics,SMB,Starter,DevTools,EMEA,Marcus Chen,2024-07,17900.0,4,35,28,78.8,82.5,19.1,89.2,64,0,461,264,1,19,0
+ACC-1180,Caliber Health,SMB,Starter,DevTools,North America,Noah Kim,2024-07,10500.0,27,40,36,90.9,79.1,7.4,91.1,51,2,511,152,1,5,0
+ACC-1181,Lumen Works,SMB,Starter,FinTech,North America,Aisha Patel,2024-07,10100.0,28,37,32,87.3,86.1,12.7,69.1,100,4,352,186,0,23,0
+ACC-1182,Pivot Logistics,SMB,Silver,MarTech,APAC,Daniel Brooks,2026-04,25000.0,23,25,12,47.0,46.9,-32.5,47.3,-22,11,170,72,1,185,1
+ACC-1183,Pulse Group,Mid-Market,Gold,E-Commerce,EMEA,Sofia Martinez,2026-01,28700.0,11,43,38,88.1,74.1,35.2,91.0,61,2,519,233,0,74,0
+ACC-1184,Tempo Logistics,Mid-Market,Silver,Insurance,EMEA,Marcus Chen,2025-07,61000.0,35,80,53,66.1,82.0,8.4,75.1,19,8,925,132,1,96,1
+ACC-1185,Aether Group,SMB,Silver,MarTech,LATAM,Liam O'Connor,2024-04,16000.0,28,38,12,30.5,51.0,-7.4,42.5,-2,10,79,94,0,84,1
+ACC-1186,Nimbus Platforms,SMB,Starter,Manufacturing,EMEA,Noah Kim,2024-10,12300.0,33,25,21,82.9,87.5,8.4,68.3,85,0,352,207,1,67,0
+ACC-1187,Lattice Logistics,Mid-Market,Gold,MarTech,EMEA,Marcus Chen,2026-04,39100.0,15,60,47,77.6,59.7,-8.0,70.7,30,5,525,196,1,124,0
+ACC-1188,Pinnacle Technologies,Enterprise,Gold,DevTools,North America,Liam O'Connor,2024-07,184700.0,23,319,183,57.3,67.7,-5.3,74.0,-4,6,3087,167,1,62,1
+ACC-1189,Vertex Works,SMB,Silver,Insurance,North America,Aisha Patel,2024-01,10000.0,27,13,12,89.9,85.7,13.7,77.3,61,1,114,131,1,20,0
+ACC-1190,Apex Finance,Mid-Market,Silver,EdTech,EMEA,Liam O'Connor,2024-01,41600.0,24,91,41,45.0,52.2,-13.2,16.0,-36,9,479,94,0,198,0
+ACC-1191,ScaleUp Analytics,SMB,Starter,Supply Chain,North America,Sofia Martinez,2024-01,23300.0,42,18,11,62.4,54.8,-7.6,41.1,39,4,142,113,0,100,0
+ACC-1192,Metric HQ,Mid-Market,Silver,FinTech,APAC,Daniel Brooks,2024-10,60900.0,12,149,148,99.0,83.1,9.7,80.0,40,2,1125,289,1,25,0
+ACC-1193,Momentum Systems,Enterprise,Gold,Manufacturing,APAC,Priya Nair,2024-04,133500.0,39,585,475,81.3,76.9,2.6,93.2,61,1,3594,175,1,57,0
+ACC-1194,Solstice Labs,SMB,Silver,DevTools,North America,Marcus Chen,2024-04,18600.0,39,25,23,91.1,86.6,26.2,84.4,80,2,306,358,1,43,0
+ACC-1195,Delta Systems,Enterprise,Platinum,Supply Chain,EMEA,Elena Rostova,2026-01,68200.0,23,478,72,15.0,25.6,-28.6,27.1,-10,8,492,67,1,113,1
+ACC-1196,Zenith Technologies,Enterprise,Gold,Clean Energy,EMEA,Elena Rostova,2026-04,179300.0,38,206,174,84.6,80.0,15.9,90.9,68,0,1914,250,1,43,0
+ACC-1197,ScaleUp AI,Mid-Market,Gold,Supply Chain,EMEA,Liam O'Connor,2025-10,33500.0,42,73,50,68.2,59.4,3.7,80.6,31,7,512,122,1,56,0
+ACC-1198,Vertex Platforms,SMB,Silver,MarTech,EMEA,Elena Rostova,2026-07,14800.0,30,26,24,91.0,89.6,7.7,81.6,87,2,225,225,1,25,0
+ACC-1199,Northstar Cloud,Enterprise,Gold,MarTech,APAC,Noah Kim,2025-04,96100.0,26,226,188,83.1,84.5,23.4,90.3,43,1,1160,315,1,28,0
+ACC-1200,Spark Solutions,Mid-Market,Gold,Clean Energy,APAC,Priya Nair,2025-07,63600.0,20,87,56,64.0,77.2,19.1,77.6,62,2,395,358,1,45,0
+ACC-1201,ScaleUp Cloud,SMB,Silver,HR Tech,EMEA,Aisha Patel,2026-01,24000.0,43,9,8,85.9,86.2,12.0,88.1,70,0,135,182,1,14,0
+ACC-1202,Metric Group,SMB,Starter,FinTech,APAC,Priya Nair,2024-04,13400.0,14,12,7,59.7,37.1,-11.0,58.0,-14,11,55,69,0,206,1
+ACC-1203,Flux Networks,Mid-Market,Gold,Insurance,North America,Daniel Brooks,2026-01,51100.0,36,43,23,52.7,44.6,-7.2,38.6,23,10,200,62,0,135,1
+ACC-1204,Cloud Solutions,Enterprise,Gold,Clean Energy,North America,Elena Rostova,2025-04,104300.0,26,157,120,76.2,77.0,38.6,97.7,71,1,770,236,1,19,0
+ACC-1205,Tempo Corp,Enterprise,Platinum,FinTech,North America,Daniel Brooks,2025-10,140300.0,34,233,214,92.0,79.8,27.7,84.4,52,3,3360,108,1,35,0
+ACC-1206,Nova Health,Enterprise,Platinum,HR Tech,APAC,Daniel Brooks,2025-01,70100.0,35,265,262,99.0,81.5,19.1,79.4,50,5,5039,165,1,14,0
+ACC-1207,Polaris Health,Enterprise,Gold,Clean Energy,EMEA,Sofia Martinez,2024-01,132500.0,19,618,451,73.0,79.5,7.6,85.1,41,2,5340,181,1,45,0
+ACC-1208,Momentum Digital,SMB,Starter,EdTech,EMEA,Marcus Chen,2025-04,22800.0,21,23,13,57.9,69.2,1.2,40.0,17,9,120,122,0,36,1
+ACC-1209,Spark Works,Enterprise,Platinum,E-Commerce,EMEA,Daniel Brooks,2024-04,102500.0,43,530,417,78.8,68.3,10.5,82.2,61,3,5914,225,1,24,0
+ACC-1210,Orbit Technologies,Mid-Market,Silver,HR Tech,North America,Daniel Brooks,2026-07,30500.0,7,114,64,56.1,58.5,-0.7,53.1,39,5,650,111,1,69,1
+ACC-1211,Bright Technologies,SMB,Starter,Manufacturing,APAC,Priya Nair,2025-04,19100.0,22,16,13,78.2,84.2,10.9,83.1,81,2,101,356,1,45,0
+ACC-1212,Cloud AI,Mid-Market,Silver,EdTech,North America,Marcus Chen,2026-01,37800.0,25,122,52,42.8,36.3,-18.7,63.7,-6,10,592,116,1,104,1
+ACC-1213,Wave Networks,Enterprise,Gold,DevTools,North America,Liam O'Connor,2026-04,192500.0,29,240,232,96.8,74.4,9.8,72.5,51,5,2086,234,1,20,0
+ACC-1214,Polaris Technologies,SMB,Silver,Insurance,North America,Marcus Chen,2026-01,14100.0,5,25,23,90.0,83.7,21.8,99.0,76,2,207,110,1,27,0
+ACC-1215,FlowGrid Solutions,SMB,Silver,Supply Chain,EMEA,Marcus Chen,2025-04,17500.0,16,16,16,99.0,84.6,5.9,84.4,56,0,136,162,1,64,0
+ACC-1216,Redwood Cloud,SMB,Starter,EdTech,APAC,Noah Kim,2025-04,10100.0,5,18,18,97.7,87.1,10.9,71.3,65,1,241,243,1,42,0
+ACC-1217,Northstar Networks,Enterprise,Gold,HealthTech,North America,Marcus Chen,2024-07,146100.0,13,225,127,56.4,82.0,7.3,68.0,38,1,2344,225,1,120,0
+ACC-1218,Pivot Software,Enterprise,Platinum,DevTools,North America,Marcus Chen,2025-07,102900.0,5,411,360,87.6,74.1,24.1,96.9,81,2,4727,206,1,44,0
+ACC-1219,Evergreen Corp,SMB,Silver,Supply Chain,North America,Sofia Martinez,2025-01,10600.0,20,26,22,84.8,97.2,26.5,82.4,67,1,192,128,1,36,0
+ACC-1220,Traction Corp,Mid-Market,Gold,DevTools,EMEA,Elena Rostova,2026-04,54300.0,41,108,89,82.3,84.9,10.3,61.1,44,2,1582,195,1,30,0
+ACC-1221,Evergreen Logistics,Mid-Market,Silver,Insurance,North America,Sofia Martinez,2025-01,28200.0,20,93,85,91.6,86.7,16.5,91.6,54,3,1277,67,1,69,0
+ACC-1222,Cloud Technologies,Mid-Market,Silver,Cybersecurity,APAC,Priya Nair,2025-07,35300.0,17,131,35,26.5,32.0,-16.0,44.2,0,10,384,131,0,142,1
+ACC-1223,Summit Logistics,SMB,Starter,EdTech,EMEA,Liam O'Connor,2026-07,14900.0,6,19,11,58.1,39.1,-10.8,52.2,-59,7,170,54,0,75,1
+ACC-1224,Harbor Group,SMB,Starter,E-Commerce,North America,Liam O'Connor,2025-10,6600.0,3,26,24,93.2,76.9,4.6,91.8,61,0,312,282,1,17,0
+ACC-1225,Solstice Commerce,Mid-Market,Silver,HealthTech,North America,Elena Rostova,2024-01,33000.0,15,87,51,58.9,18.0,-10.1,40.8,-32,9,291,36,0,148,1
+ACC-1226,Traction Technologies,SMB,Starter,Clean Energy,APAC,Aisha Patel,2024-01,15400.0,37,24,10,43.0,44.4,-14.2,27.7,-47,6,64,53,0,150,1
+ACC-1227,Horizon Health,Enterprise,Platinum,FinTech,APAC,Aisha Patel,2025-04,93600.0,26,174,125,71.9,64.1,4.0,59.7,53,4,1983,256,1,81,0
+ACC-1228,Zenith Networks,Mid-Market,Silver,Supply Chain,APAC,Daniel Brooks,2026-04,63600.0,9,91,73,80.3,81.7,17.7,91.6,69,2,1406,136,1,8,0
+ACC-1229,Verge Group,SMB,Starter,Clean Energy,EMEA,Aisha Patel,2025-04,12200.0,24,30,20,68.1,79.5,18.5,84.4,52,1,210,294,1,12,0
+ACC-1230,Redwood Technologies,Enterprise,Gold,HealthTech,North America,Daniel Brooks,2025-01,103800.0,19,345,275,79.7,98.8,26.5,99.0,34,1,2847,167,1,49,0
+ACC-1231,Altiq Health,Enterprise,Gold,Cybersecurity,EMEA,Aisha Patel,2024-10,111700.0,28,525,421,80.2,90.6,14.6,75.5,43,1,7176,336,1,47,0
+ACC-1232,Flux Dynamics,Mid-Market,Silver,Cybersecurity,EMEA,Noah Kim,2025-10,34400.0,23,140,129,92.1,79.0,7.0,93.8,81,1,2095,269,1,55,0
+ACC-1233,Relay Software,SMB,Starter,DevTools,North America,Liam O'Connor,2025-10,24900.0,38,9,3,33.4,38.4,-27.8,52.7,-10,10,33,15,0,186,1
+ACC-1234,Elevate Technologies,Mid-Market,Silver,MarTech,North America,Liam O'Connor,2025-01,43800.0,29,82,56,68.4,68.4,-11.3,47.9,-2,4,542,130,1,73,1
+ACC-1235,Solstice Analytics,SMB,Starter,Insurance,North America,Aisha Patel,2025-01,7100.0,8,43,33,77.0,97.8,0.3,90.4,68,3,289,238,1,18,0
+ACC-1236,Core Networks,SMB,Starter,HealthTech,EMEA,Aisha Patel,2024-07,21900.0,23,15,9,62.7,32.1,-9.1,56.2,8,10,128,49,0,132,1
+ACC-1237,Northstar Digital,Mid-Market,Silver,FinTech,EMEA,Elena Rostova,2024-04,33300.0,3,109,47,43.3,24.2,-25.5,46.3,-36,11,291,121,0,98,1
+ACC-1238,Helios Dynamics,SMB,Silver,Cybersecurity,APAC,Noah Kim,2025-01,25000.0,35,8,5,65.2,65.8,-1.1,66.0,-12,4,27,241,1,55,0
+ACC-1239,Radiant Health,Enterprise,Platinum,Manufacturing,EMEA,Aisha Patel,2025-01,82300.0,23,451,273,60.5,61.1,0.2,56.8,59,4,4439,157,1,60,0
+ACC-1240,Catalyst Logistics,Enterprise,Platinum,DevTools,APAC,Priya Nair,2024-07,103800.0,39,605,469,77.6,92.0,2.7,70.0,57,1,5080,250,1,36,0
+ACC-1241,Terra Solutions,SMB,Starter,Cybersecurity,North America,Priya Nair,2025-04,24500.0,33,31,7,22.4,41.1,-16.6,33.6,7,11,85,64,0,155,1
+ACC-1242,Frontier Platforms,SMB,Starter,DevTools,APAC,Sofia Martinez,2026-04,18800.0,40,13,12,93.1,79.6,7.8,74.3,63,1,103,140,1,17,0
+ACC-1243,Apex Analytics,Enterprise,Platinum,Cybersecurity,North America,Sofia Martinez,2025-07,140200.0,5,276,165,59.8,33.2,-35.0,61.1,-18,9,1599,129,1,171,1
+ACC-1244,ScaleUp Corp,Mid-Market,Silver,HealthTech,APAC,Daniel Brooks,2025-10,27900.0,22,116,107,92.4,89.6,27.3,75.9,67,4,1116,202,1,46,0
+ACC-1245,Redwood Health,SMB,Starter,HR Tech,EMEA,Elena Rostova,2025-10,14300.0,9,10,8,80.6,82.2,-2.0,88.8,58,2,61,252,1,26,0
+ACC-1246,Cloud Works,SMB,Starter,FinTech,EMEA,Marcus Chen,2024-01,9000.0,36,35,22,61.9,64.1,-13.6,54.9,12,5,237,250,1,55,1
+ACC-1247,Quantum Platforms,SMB,Silver,HealthTech,EMEA,Elena Rostova,2026-01,6800.0,35,10,7,71.6,53.6,-8.7,52.9,-15,8,52,228,1,52,1
+ACC-1248,Datapulse Group,Mid-Market,Silver,Manufacturing,LATAM,Sofia Martinez,2024-01,43000.0,37,138,109,78.8,99.0,18.0,82.0,40,1,2091,310,1,9,0
+ACC-1249,Redwood Analytics,Mid-Market,Silver,EdTech,EMEA,Noah Kim,2026-04,62100.0,36,109,88,80.6,87.4,27.5,81.5,45,1,952,152,1,9,0
+ACC-1250,Spark Cloud,Mid-Market,Silver,Insurance,APAC,Daniel Brooks,2026-07,28800.0,3,56,23,41.9,55.8,-12.7,42.8,-9,13,384,118,1,181,1
+ACC-1251,Elevate Labs,SMB,Starter,DevTools,EMEA,Liam O'Connor,2025-07,21300.0,9,40,24,61.2,65.7,3.0,78.2,-6,6,207,222,1,96,1
+ACC-1252,Vector Labs,SMB,Starter,Manufacturing,EMEA,Daniel Brooks,2026-04,20800.0,7,31,10,32.0,53.4,-38.9,37.9,-51,10,113,24,0,168,1
+ACC-1253,Solstice Finance,Mid-Market,Silver,Cybersecurity,EMEA,Aisha Patel,2025-01,58500.0,13,69,61,88.1,79.5,18.7,69.8,53,2,534,253,1,52,0
+ACC-1254,Nimbus Software,Mid-Market,Gold,EdTech,EMEA,Priya Nair,2024-07,61800.0,41,93,77,82.8,77.7,30.3,79.8,56,2,951,160,0,50,0
+ACC-1255,Clear Platforms,Enterprise,Platinum,Cybersecurity,EMEA,Liam O'Connor,2024-10,141800.0,31,392,282,72.0,50.5,-46.0,34.4,-9,15,3262,130,1,108,1
+ACC-1256,Polaris Solutions,SMB,Starter,HR Tech,LATAM,Aisha Patel,2024-10,17700.0,21,14,6,43.6,18.0,-18.7,47.9,12,8,64,69,0,95,1
+ACC-1257,Lattice Systems,SMB,Starter,Insurance,APAC,Daniel Brooks,2024-01,16300.0,44,10,9,94.2,86.7,16.9,60.0,79,3,162,269,1,59,0
+ACC-1258,Polaris Digital,Enterprise,Gold,DevTools,APAC,Aisha Patel,2025-07,69200.0,8,515,443,85.9,91.8,36.8,73.5,67,3,4767,298,1,65,0
+ACC-1259,Cloud HQ,Enterprise,Platinum,E-Commerce,North America,Daniel Brooks,2025-01,101600.0,10,150,118,78.8,86.7,34.5,80.0,65,4,1848,299,0,15,0
+ACC-1260,Orbit Health,Mid-Market,Gold,Supply Chain,EMEA,Elena Rostova,2025-10,35900.0,6,123,65,52.7,67.9,0.6,68.1,17,1,606,256,1,84,0
+ACC-1261,Delta HQ,Enterprise,Gold,HR Tech,EMEA,Noah Kim,2024-04,116000.0,25,623,516,82.8,83.8,1.2,94.6,52,3,6641,247,0,51,0
+ACC-1262,Strata Finance,SMB,Starter,DevTools,North America,Elena Rostova,2024-01,22400.0,19,36,18,49.3,54.2,-6.9,55.9,-40,4,244,87,1,163,1
+ACC-1263,Octane Group,Mid-Market,Silver,E-Commerce,North America,Priya Nair,2026-07,44700.0,14,49,21,42.2,53.5,-22.6,37.2,-19,6,114,81,0,199,1
+ACC-1264,Synergy Systems,Enterprise,Platinum,Insurance,APAC,Priya Nair,2025-04,170600.0,7,590,375,63.6,62.5,-1.0,61.5,54,5,5026,113,1,38,0
+ACC-1265,Aether Digital,SMB,Starter,HealthTech,North America,Marcus Chen,2024-04,7100.0,8,29,26,89.2,90.3,19.3,74.0,64,3,195,326,1,9,0
+ACC-1266,ScaleUp Labs,Enterprise,Gold,Clean Energy,North America,Sofia Martinez,2026-07,174100.0,34,347,245,70.5,99.0,-2.0,89.2,73,2,5169,220,1,43,0
+ACC-1267,Pivot Health,Mid-Market,Gold,Cybersecurity,North America,Priya Nair,2024-10,26200.0,43,96,63,66.0,62.2,-2.4,78.0,47,3,436,257,0,41,0
+ACC-1268,Flux HQ,Enterprise,Platinum,E-Commerce,North America,Priya Nair,2026-01,166200.0,34,292,253,86.8,81.8,5.3,71.9,38,0,4744,199,1,49,0
+ACC-1269,Pinnacle Logistics,Enterprise,Platinum,MarTech,North America,Liam O'Connor,2025-04,192600.0,19,345,322,93.2,84.3,6.2,81.8,46,3,3746,251,1,47,0
+ACC-1270,Zenith Health,Enterprise,Platinum,Clean Energy,LATAM,Daniel Brooks,2025-04,92700.0,26,377,296,78.5,79.5,11.3,89.2,70,3,1956,294,1,47,0
+ACC-1271,Helios Finance,Enterprise,Platinum,Supply Chain,North America,Marcus Chen,2024-07,116500.0,30,437,410,93.8,80.2,4.5,84.2,58,0,3861,103,1,64,0
+ACC-1272,Vanguard Technologies,Enterprise,Platinum,HR Tech,EMEA,Sofia Martinez,2025-04,96700.0,21,306,303,99.0,86.0,14.7,65.4,25,2,2200,198,1,68,0
+ACC-1273,Metric Systems,Enterprise,Platinum,Supply Chain,North America,Aisha Patel,2024-01,99200.0,7,589,339,57.6,68.2,5.6,84.0,41,7,2521,256,1,100,0
+ACC-1274,Northstar Systems,Mid-Market,Silver,Clean Energy,EMEA,Aisha Patel,2024-10,56700.0,21,41,34,82.9,98.0,23.0,89.3,77,0,614,178,1,55,0
+ACC-1275,Evergreen HQ,SMB,Starter,Manufacturing,EMEA,Elena Rostova,2025-07,24400.0,38,15,13,87.8,83.0,27.0,78.9,88,2,169,154,1,61,0
+ACC-1276,Caliber Solutions,Mid-Market,Silver,HR Tech,EMEA,Daniel Brooks,2025-04,33600.0,39,132,91,68.9,60.8,-9.8,76.3,41,7,1145,199,1,121,0
+ACC-1277,Flux Health,Mid-Market,Gold,Insurance,EMEA,Priya Nair,2026-07,46300.0,34,114,99,86.8,81.3,23.1,89.8,38,2,1653,323,1,49,0
+ACC-1278,Metric Corp,Mid-Market,Gold,Manufacturing,North America,Priya Nair,2024-01,48700.0,8,115,96,83.5,94.4,6.5,76.8,64,1,1862,330,1,30,0
+ACC-1279,FlowGrid Digital,SMB,Silver,HR Tech,North America,Aisha Patel,2024-07,9000.0,26,31,26,85.2,79.1,27.4,90.2,56,2,268,102,1,13,0
+ACC-1280,Pinnacle Dynamics,SMB,Starter,HealthTech,EMEA,Noah Kim,2024-07,14500.0,23,43,41,94.8,92.0,13.7,84.9,54,3,579,99,1,19,0
+ACC-1281,Radiant Commerce,Enterprise,Platinum,DevTools,APAC,Noah Kim,2026-04,117300.0,8,388,212,54.5,61.1,-6.9,68.4,24,4,1977,102,1,45,0
+ACC-1282,Titan Technologies,Enterprise,Gold,HealthTech,EMEA,Liam O'Connor,2025-07,162800.0,34,370,317,85.6,75.0,25.1,83.8,46,1,4919,337,1,39,0
+ACC-1283,Altiq Finance,Enterprise,Platinum,DevTools,North America,Noah Kim,2026-04,112200.0,32,521,310,59.4,64.1,-36.6,46.6,-25,6,3528,123,0,181,0
+ACC-1284,Nimbus Systems,Mid-Market,Silver,E-Commerce,LATAM,Elena Rostova,2025-07,50000.0,31,140,65,46.1,39.7,-23.4,18.6,4,14,542,92,0,134,1
+ACC-1285,ScaleUp Finance,Mid-Market,Gold,E-Commerce,North America,Elena Rostova,2025-01,35000.0,7,74,49,66.1,67.2,-3.8,70.3,35,5,902,44,0,131,0
